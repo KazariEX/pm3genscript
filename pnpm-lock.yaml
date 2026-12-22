@@ -16,10 +16,10 @@ catalogs:
       specifier: ^1.99.1
       version: 1.99.1
     '@volar/language-server':
-      specifier: ^2.4.12
+      specifier: ~2.4.12
       version: 2.4.12
     '@volar/vscode':
-      specifier: ^2.4.12
+      specifier: ~2.4.12
       version: 2.4.12
     '@vscode/vsce':
       specifier: ^3.3.2

@@ -5,8 +5,8 @@ catalog:
   "@antfu/eslint-config": ^4.12.0
   "@types/node": ^22.15.2
   "@types/vscode": ^1.99.1
-  "@volar/language-server": ^2.4.12
-  "@volar/vscode": ^2.4.12
+  "@volar/language-server": ~2.4.12
+  "@volar/vscode": ~2.4.12
   "@vscode/vsce": ^3.3.2
   "@zinkawaii/eslint-config": ^0.2.3
   "@zinkawaii/scripts": ^0.0.2
